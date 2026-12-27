@@ -16,6 +16,8 @@ public final class FoodValues {
 
     public static final float REGEN_EXHAUSTION_INCREMENT = 6.0F;
     public static final float MAX_EXHAUSTION = 4.0F;
+    /** Vanilla never lets a player's exhaustion pass this (FoodData.addExhaustion). */
+    private static final float EXHAUSTION_LIMIT = 40.0F;
 
     /** A food item's two components. */
     public record Food(ItemStack stack, FoodProperties food, Consumable consumable) {
@@ -90,6 +92,10 @@ public final class FoodValues {
         if (!Float.isFinite(exhaustionLevel) || !Float.isFinite(saturationLevel)) {
             return 0;
         }
+        // Both numbers come from the server. Far outside vanilla's range, taking 4 off or adding a round no longer
+        // changes the float, and the loops below would never end.
+        exhaustionLevel = Math.clamp(exhaustionLevel, 0, EXHAUSTION_LIMIT);
+        saturationLevel = Math.min(saturationLevel, foodLevel);
 
         while (foodLevel >= 18) {
             while (exhaustionLevel > MAX_EXHAUSTION) {
@@ -101,7 +107,7 @@ public final class FoodValues {
                 }
             }
             // Treat a saturation too small to move the exhaustion's float value as zero, or this never ends.
-            if (foodLevel >= 20 && Float.compare(saturationLevel, Float.MIN_NORMAL) > 0) {
+            if (foodLevel >= 20 && saturationLevel > 1.0e-6F) {
                 // Fast regeneration. Only health and exhaustion change in this branch, so it repeats until the
                 // exhaustion passes the maximum: add all of those rounds at once instead of looping through them.
                 float limitedSaturationLevel = Math.min(saturationLevel, REGEN_EXHAUSTION_INCREMENT);

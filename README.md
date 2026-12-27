@@ -49,7 +49,8 @@ The mod builds against a checkout of the Voxelyn loader repository (`voxelynDir`
 .\gradlew.bat build
 ```
 
-The jar is written to `build/libs`. `.\gradlew.bat runClient` starts the game with the mod.
+The jar is written to `build/libs`. The build runs the unit tests: the health estimate ends for any numbers a server
+can send, and gives the same answers as before for ordinary ones. `.\gradlew.bat runClient` starts the game with the mod.
 
 ## Checking it in the game
 
@@ -57,7 +58,7 @@ The jar is written to `build/libs`. `.\gradlew.bat runClient` starts the game wi
 down, holds different foods and opens the inventory, taking screenshots at each step. From the loader repository:
 
 ```powershell
-.\gradlew.bat :loader:runClient -PclientDir=run/foodhud -Pinspector=false -PuiTour=D:\Projects\voxelyn-foodhud\tools\tour.txt -PextraMods=D:\Projects\voxelyn-foodhud\build\libs\voxelyn-foodhud-0.1.0.jar
+.\gradlew.bat :loader:runClient -PclientDir=run/foodhud -Pinspector=false -PuiTour=D:\Projects\voxelyn-foodhud\tools\tour.txt -PextraMods=D:\Projects\voxelyn-foodhud\build\libs\voxelyn-foodhud-0.1.1.jar
 ```
 
 In a new `run/foodhud` folder the game opens on its first-run accessibility screen and the script never starts: run
