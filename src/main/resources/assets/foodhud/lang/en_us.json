@@ -1,0 +1,13 @@
+{
+  "config.foodhud.section.tooltip": "Item tooltips",
+  "config.foodhud.section.hud": "HUD",
+  "config.foodhud.tooltip.showWithShift": "Food values while holding Shift",
+  "config.foodhud.tooltip.showAlways": "Food values always",
+  "config.foodhud.hud.saturation": "Saturation on the hunger bar",
+  "config.foodhud.hud.heldFood": "Hunger restored by held food",
+  "config.foodhud.hud.offhandFood": "Include food in the off hand",
+  "config.foodhud.hud.exhaustion": "Exhaustion behind the hunger bar",
+  "config.foodhud.hud.healthEstimate": "Health restored by held food",
+  "config.foodhud.hud.followIconShake": "Follow the game's icon shake",
+  "config.foodhud.hud.maxFlashAlpha": "Brightest flash"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "foodhud",
+  "version": "${version}",
+  "name": "Voxelyn Food HUD",
+  "description": "Shows what food does before you eat it: hunger and saturation restored on the hunger bar, health restored on the hearts, your saturation and exhaustion, and food values in item tooltips. A modified version of AppleSkin by squeek502.",
+  "authors": ["Voxelyn", "squeek502 (AppleSkin, the original mod)"],
+  "license": "Unlicense",
+  "side": "either",
+  "accessWidener": "foodhud.accesswidener",
+  "entrypoints": {
+    "main": "net.voxelyn.foodhud.FoodHud",
+    "client": "net.voxelyn.foodhud.client.FoodHudClient"
+  },
+  "depends": { "voxelyn": ">=0.1.0", "minecraft": "26.4.1" }
+}
