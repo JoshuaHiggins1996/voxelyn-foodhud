@@ -1,0 +1,26 @@
+{
+  "slug": "food-hud",
+  "modId": "foodhud",
+  "name": "Voxelyn Food HUD",
+  "side": "client",
+  "categories": [
+    "food",
+    "utility"
+  ],
+  "licence": {
+    "id": "Unlicense"
+  },
+  "summary": "Shows what food does before you eat it: hunger and saturation on the hunger bar, health on the hearts, and food values in tooltips.",
+  "description": "Shows what food does before you eat it: hunger and saturation restored on the hunger bar, health restored on the hearts, your saturation and exhaustion, and food values in item tooltips.\n\nIt works on your own PC alone, on any server. If the server has it too, the server sends your exact saturation and exhaustion; without that the exhaustion bar stays hidden and saturation is only as fresh as the game sends it.\n\nThis is a modified version of AppleSkin for the Voxelyn mod loader. It is a separate mod, not made or supported by the AppleSkin authors.",
+  "credits": [
+    {
+      "name": "AppleSkin",
+      "author": "squeek502 (Ryan Liptak) and contributors",
+      "url": "https://github.com/squeek502/AppleSkin",
+      "licence": "Unlicense",
+      "note": "Adapted for the Voxelyn mod loader."
+    }
+  ],
+  "sourceUrl": "https://github.com/JoshuaHiggins1996/voxelyn-foodhud",
+  "issuesUrl": "https://github.com/JoshuaHiggins1996/voxelyn-foodhud/issues"
+}
