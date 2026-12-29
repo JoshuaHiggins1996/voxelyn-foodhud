@@ -22,5 +22,15 @@
     }
   ],
   "sourceUrl": "https://github.com/JoshuaHiggins1996/voxelyn-foodhud",
-  "issuesUrl": "https://github.com/JoshuaHiggins1996/voxelyn-foodhud/issues"
+  "issuesUrl": "https://github.com/JoshuaHiggins1996/voxelyn-foodhud/issues",
+  "screenshots": [
+    {
+      "file": "screenshots/library/1.jpg",
+      "caption": "Hunger and saturation in the tooltip"
+    },
+    {
+      "file": "screenshots/library/2.jpg",
+      "caption": "What the food in your hand would fill, shown on the bars"
+    }
+  ]
 }
